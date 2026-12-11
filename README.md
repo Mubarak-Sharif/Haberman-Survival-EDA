@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🩺 Haberman's Survival — EDA Practice Project
+# 🩺 Haberman's Survival EDA Practice Project
 
 **Which factors separate patients who survived 5+ years after breast cancer surgery from those who did not?**
 
@@ -19,7 +19,7 @@
 
 This is a **practice project** I did to learn exploratory data analysis (EDA) with Python. It explores the **Haberman's Survival dataset** (306 patients, 1958–1969): it checks the data, compares the two survival groups with plots and statistics, and finds which feature separates them best.
 
-## 🙏 Credits
+##  Credits
 
 - **Dataset:** [Haberman's Survival Data Set on Kaggle](https://www.kaggle.com/gilsousa/habermans-survival-data-set). The data belongs to its original source.
 - **Practice material:** the analysis follows a guided Data Science practice exercise on the Haberman dataset.
